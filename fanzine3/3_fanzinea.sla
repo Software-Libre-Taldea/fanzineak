@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SCRIBUSUTF8NEW Version="1.6.1">
+    <DOCUMENT ANZPAGES="12" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" PRESET="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" ORIENTATION="0" PAGESIZE="A4" FIRSTNUM="1" BOOK="1" AUTOSPALTEN="1" ABSTSPALTEN="11" UNITS="2" DFONT="DejaVu Sans Book" DSIZE="12" DCOL="1" DGAP="0" TabFill="" TabWidth="36" TextDistLeft="0" TextDistRight="0" TextDistBottom="0" TextDistTop="0" FirstLineOffset="1" AUTHOR="" COMMENTS="" KEYWORDS="" PUBLISHER="" DOCDATE="" DOCTYPE="" DOCFORMAT="" DOCIDENT="" DOCSOURCE="" DOCLANGINFO="" DOCRELATION="" DOCCOVER="" DOCRIGHTS="" DOCCONTRIB="" TITLE="" SUBJECT="" VHOCH="33" VHOCHSC="66" VTIEF="33" VTIEFSC="66" VKAPIT="75" BASEGRID="14.4" BASEO="0" AUTOL="100" UnderlinePos="-1" UnderlineWidth="-1" StrikeThruPos="-1" StrikeThruWidth="-1" GROUPC="1" HCMS="0" DPSo="0" DPSFo="0" DPuse="0" DPgam="0" DPbla="1" DPPr="ISO Coated v2 300% (basICColor)" DPIn="sRGB display profile (ICC v2.2)" DPInCMYK="ISO Coated v2 300% (basICColor)" DPIn2="sRGB display profile (ICC v2.2)" DPIn3="ISO Coated v2 300% (basICColor)" DISc="1" DIIm="0" ALAYER="0" LANGUAGE="eu" AUTOMATIC="1" AUTOCHECK="0" GUIDELOCK="0" SnapToGuides="0" SnapToGrid="0" SnapToElement="0" MINGRID="20" MAJGRID="100" SHOWGRID="0" SHOWGUIDES="1" showcolborders="1" SHOWFRAME="1" SHOWControl="0" SHOWLAYERM="0" SHOWMARGIN="1" SHOWBASE="0" SHOWPICT="1" SHOWLINK="0" rulerMode="1" showrulers="1" showBleed="1" rulerXoffset="0" rulerYoffset="0" GuideRad="10" GRAB="4" POLYC="4" POLYF="0.5" POLYR="0" POLYIR="0" POLYCUR="0" POLYOCUR="0" POLYS="0" arcStartAngle="30" arcSweepAngle="300" spiralStartAngle="0" spiralEndAngle="1080" spiralFactor="1.2" AutoSave="1" AutoSaveTime="600000" AutoSaveCount="1" AutoSaveKeep="0" AUtoSaveInDocDir="1" AutoSaveDir="" ScratchBottom="20" ScratchLeft="100" ScratchRight="100" ScratchTop="20" GapHorizontal="0" GapVertical="40" StartArrow="0" EndArrow="0" PEN="Black" BRUSH="None" PENLINE="Black" PENTEXT="Black" StrokeText="Black" TextBackGround="None" TextLineColor="None" TextBackGroundShade="100" TextLineShade="100" TextPenShade="100" TextStrokeShade="100" STIL="1" STILLINE="1" WIDTH="1" WIDTHLINE="1" PENSHADE="100" LINESHADE="100" BRUSHSHADE="100" CPICT="None" PICTSHADE="100" CSPICT="None" PICTSSHADE="100" PICTSCX="1" PICTSCY="1" PSCALE="1" PASPECT="1" EmbeddedPath="0" HalfRes="1" dispX="10" dispY="10" constrain="15" MINORC="#00ff00" MAJORC="#00ff00" GuideC="#000080" BaseC="#c0c0c0" renderStack="2 0 4 1 3" GridType="0" PAGEC="#ffffff" MARGC="#0000ff" RANDF="0" currentProfile="PDF 1.4" calligraphicPenFillColor="Black" calligraphicPenLineColor="Black" calligraphicPenFillColorShade="100" calligraphicPenLineColorShade="100" calligraphicPenLineWidth="1" calligraphicPenAngle="0" calligraphicPenWidth="10" calligraphicPenStyle="1">
+        <CheckProfile Name="PDF 1.3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.5" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF 1.6" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-1a" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="1" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-3" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="1" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PDF/X-4" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="0" minResolution="144" maxResolution="2400" checkAnnotations="1" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="1" checkFontNotEmbedded="1" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <CheckProfile Name="PostScript" ignoreErrors="0" autoCheck="1" checkGlyphs="1" checkOrphans="1" checkOverflow="1" checkPictures="1" checkPartFilledImageFrames="0" checkResolution="1" checkTransparency="1" minResolution="144" maxResolution="2400" checkAnnotations="0" checkRasterPDF="1" checkForGIF="1" ignoreOffLayers="0" checkNotCMYKOrSpot="0" checkDeviceColorsAndOutputIntent="0" checkFontNotEmbedded="0" checkFontIsOpenType="0" checkAppliedMasterDifferentSide="1" checkEmptyTextFrames="1"/>
+        <COLOR NAME="Accent" SPACE="CMYK" C="1.6" M="81.9" Y="92.8" K="8.8"/>
+        <COLOR NAME="Background" SPACE="CMYK" C="1.75478751812009" M="14.4975967040513" Y="20.2578774700542" K="0.00457770656900893"/>
+        <COLOR NAME="Black" SPACE="CMYK" C="0" M="0" Y="0" K="100"/>
+        <COLOR NAME="Blue" SPACE="RGB" R="0" G="0" B="255"/>
+        <COLOR NAME="Cool Black" SPACE="CMYK" C="60" M="0" Y="0" K="100"/>
+        <COLOR NAME="Cyan" SPACE="CMYK" C="100" M="0" Y="0" K="0"/>
+        <COLOR NAME="Green" SPACE="RGB" R="0" G="255" B="0"/>
+        <COLOR NAME="Magenta" SPACE="CMYK" C="0" M="100" Y="0" K="0"/>
+        <COLOR NAME="Red" SPACE="RGB" R="255" G="0" B="0"/>
+        <COLOR NAME="Registration" SPACE="CMYK" C="100" M="100" Y="100" K="100" Register="1"/>
+        <COLOR NAME="Rich Black" SPACE="CMYK" C="60" M="40" Y="40" K="100"/>
+        <COLOR NAME="Warm Black" SPACE="CMYK" C="0" M="60" Y="29.8039215686275" K="100"/>
+        <COLOR NAME="White" SPACE="CMYK" C="0" M="0" Y="0" K="0"/>
+        <COLOR NAME="Yellow" SPACE="CMYK" C="0" M="0" Y="100" K="0"/>
+        <HYPHEN/>
+        <CHARSTYLE CNAME="Default Character Style" DefaultStyle="1" FONT="DejaVu Sans Book" FONTSIZE="12" FONTFEATURES="" FEATURES="inherit" FCOLOR="Black" FSHADE="100" HyphenWordMin="3" SCOLOR="Black" BGCOLOR="None" BGSHADE="100" SSHADE="100" TXTSHX="5" TXTSHY="-5" TXTOUT="1" TXTULP="-0.1" TXTULW="-0.1" TXTSTP="-0.1" TXTSTW="-0.1" SCALEH="100" SCALEV="100" BASEO="0" KERN="0" LANGUAGE="eu"/>
+        <STYLE NAME="Default Paragraph Style" DefaultStyle="1" ALIGN="4" DIRECTION="0" LINESPMode="0" LINESP="17" INDENT="0" RMARGIN="0" FIRST="0" VOR="0" NACH="0" ParagraphEffectOffset="0" DROP="0" DROPLIN="2" Bullet="0" BulletStr="•" Numeration="0" HyphenConsecutiveLines="2" BCOLOR="None" BSHADE="100" CPARENT="Default Character Style" FONT="Gentium Plus Regular" FONTSIZE="14" FONTFEATURES="-liga,-clig"/>
+        <STYLE NAME="Title Style" FONT="Futura Extra Bold" FONTSIZE="20" FONTFEATURES="-liga,-clig" LANGUAGE="eu"/>
+        <STYLE NAME="New Style" PARENT="Default Paragraph Style" ALIGN="3" LINESP="21.3" NACH="9"/>
+        <TableStyle NAME="Default Table Style" DefaultStyle="1" FillColor="None" FillShade="100">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </TableStyle>
+        <CellStyle NAME="Default Cell Style" DefaultStyle="1" FillColor="None" FillShade="100" LeftPadding="1" RightPadding="1" TopPadding="1" BottomPadding="1">
+            <TableBorderLeft>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderLeft>
+            <TableBorderRight>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderRight>
+            <TableBorderTop>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderTop>
+            <TableBorderBottom>
+                <TableBorderLine Width="1" PenStyle="1" Color="Black" Shade="100"/>
+            </TableBorderBottom>
+        </CellStyle>
+        <LAYERS NUMMER="0" LEVEL="0" NAME="Background" SICHTBAR="1" DRUCKEN="1" EDIT="1" SELECT="0" FLOW="1" TRANS="1" BLEND="0" OUTL="0" LAYERC="#000000"/>
+        <Printer firstUse="1" toFile="0" useAltPrintCommand="0" outputSeparations="0" useSpotColors="1" useColor="1" mirrorH="0" mirrorV="0" useICC="0" doGCR="0" doClip="0" setDevParam="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" includePDFMarks="1" PSLevel="3" PrintEngine="3" markLength="20" markOffset="0" BleedTop="0" BleedLeft="0" BleedRight="0" BleedBottom="0" printer="File" filename="" separationName="All" printerCommand=""/>
+        <PDF firstUse="0" Thumbnails="0" Articles="0" Bookmarks="0" Compress="1" CMethod="0" Quality="0" EmbedPDF="0" MirrorH="0" MirrorV="0" Clip="0" rangeSel="0" rangeTxt="" RotateDeg="0" PresentMode="0" RecalcPic="0" FontEmbedding="0" Grayscale="0" RGBMode="1" UseProfiles="0" UseProfiles2="0" Binding="0" PicRes="300" Resolution="300" Version="14" Intent="1" Intent2="0" SolidP="sRGB display profile (ICC v2.2)" ImageP="sRGB display profile (ICC v2.2)" PrintP="ISO Coated v2 300% (basICColor)" InfoString="" BTop="0" BLeft="0" BRight="0" BBottom="0" useDocBleeds="1" cropMarks="0" bleedMarks="0" registrationMarks="0" colorMarks="0" docInfoMarks="0" markLength="20.0016" markOffset="0" ImagePr="0" PassOwner="" PassUser="" Permissions="-4" Encrypt="0" UseLayers="0" UseLpi="0" UseSpotColors="1" doMultiFile="0" displayBookmarks="0" displayFullscreen="0" displayLayers="0" displayThumbs="0" hideMenuBar="0" hideToolBar="0" fitWindow="0" openAfterExport="0" PageLayout="0" openAction="">
+            <Fonts Name="Gentium Italic"/>
+            <Fonts Name="Gentium Regular"/>
+            <Subset Name="Futura Extra Bold"/>
+            <LPI Color="" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Black" Frequency="133" Angle="45" SpotFunction="3"/>
+            <LPI Color="Cyan" Frequency="133" Angle="105" SpotFunction="3"/>
+            <LPI Color="Magenta" Frequency="133" Angle="75" SpotFunction="3"/>
+            <LPI Color="Yellow" Frequency="133" Angle="90" SpotFunction="3"/>
+        </PDF>
+        <DocItemAttributes/>
+        <TablesOfContents/>
+        <NotesStyles>
+            <notesStyle Name="Default" Start="1" Endnotes="0" Type="Type_1_2_3" Range="0" Prefix="" Suffix=")" AutoHeight="1" AutoWidth="1" AutoRemove="1" AutoWeld="1" SuperNote="1" SuperMaster="1" MarksStyle="" NotesStyle=""/>
+        </NotesStyles>
+        <PageSets>
+            <Set Name="Single Page" FirstPage="0" Rows="1" Columns="1"/>
+            <Set Name="Facing Pages" FirstPage="1" Rows="1" Columns="2">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="3-Fold" FirstPage="0" Rows="1" Columns="3">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+            <Set Name="4-Fold" FirstPage="0" Rows="1" Columns="4">
+                <PageNames Name="Left Page"/>
+                <PageNames Name="Middle Left"/>
+                <PageNames Name="Middle Right"/>
+                <PageNames Name="Right Page"/>
+            </Set>
+        </PageSets>
+        <Sections>
+            <Section Number="0" Name="Section 1" From="0" To="11" Type="Type_1_2_3" Start="1" Reversed="0" Active="1" FillChar="0" FieldWidth="0"/>
+        </Sections>
+        <MASTERPAGE PAGEXPOS="100" PAGEYPOS="20" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="0" NAM="Normal Left" MNAM="" Size="Custom" Orientation="0" LEFT="1" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <MASTERPAGE PAGEXPOS="100" PAGEYPOS="20" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="1" NAM="Normal Right" MNAM="" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="20" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="0" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="901.8888" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="1" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="901.8888" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="2" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="1783.7776" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="3" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="1783.7776" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="4" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="2665.6664" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="5" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="2665.6664" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="6" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="3547.5552" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="7" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="3547.5552" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="8" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="4429.444" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="9" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="695.2744" PAGEYPOS="4429.444" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="10" NAM="" MNAM="Normal Right" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGE PAGEXPOS="100" PAGEYPOS="5311.3328" PAGEWIDTH="595.2744" PAGEHEIGHT="841.8888" BORDERLEFT="40" BORDERRIGHT="40" BORDERTOP="40" BORDERBOTTOM="40" NUM="11" NAM="" MNAM="Normal Left" Size="Custom" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
+        <PAGEOBJECT XPOS="736.311097247706" YPOS="4098.32110091743" OwnPage="8" ItemID="316440006" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="141.036697247706" gYpos="4098.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="736.311097247706" YPOS="3838.32110091743" OwnPage="8" ItemID="316519190" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="141.036697247706" gYpos="3838.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="735.036697247706" YPOS="3588.32110091743" OwnPage="8" ItemID="316538550" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="735.036697247706" gYpos="3588.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="140.036697247706" YPOS="4233.32110091743" OwnPage="7" ItemID="316526006" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="140.036697247706" gYpos="4233.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="140.036697247706" YPOS="4012.32110091743" OwnPage="7" ItemID="316473414" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="140.036697247706" gYpos="4012.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="140.036697247706" YPOS="3784.32110091743" OwnPage="7" ItemID="316577222" PTYPE="6" WIDTH="515.229357798165" HEIGHT="114.436435124509" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PCOLOR="Background" PLINEART="1" PLINEEND="32" path="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" copath="M0 0 L515.229 0 L515.229 114.436 L0 114.436 L0 0 Z" gXpos="140.036697247706" gYpos="3784.32110091743" gWidth="0" gHeight="0" LAYER="0"/>
+        <PAGEOBJECT XPOS="139.036697247706" YPOS="3588.20917431193" OwnPage="7" ItemID="326292294" PTYPE="4" WIDTH="515.449541284404" HEIGHT="84.0220183486239" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L515.45 0 L515.45 84.022 L0 84.022 L0 0 Z" copath="M0 0 L515.45 0 L515.45 84.022 L0 84.022 L0 0 Z" gXpos="139.036697247706" gYpos="3588.20917431193" gWidth="0" gHeight="0" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" LINESPMode="0" LINESP="37" FONT="Futura Extra Bold" FONTSIZE="27" LANGUAGE="eu"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="27" LANGUAGE="eu" CH="Horoskopoa: Zer gertatuko zaizu hilabete honetan?"/>
+                <trail ALIGN="1" LINESPMode="0" LINESP="37"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="213.38915389837" YPOS="3682.94495412844" OwnPage="7" ItemID="326348870" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="213.38915389837" gYpos="3682.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Aries"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="148.137464788732" YPOS="3703.53943652256" OwnPage="7" ItemID="326344246" PTYPE="4" WIDTH="497.357337687509" HEIGHT="81.066871873755" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L497.357 0 L497.357 81.0669 L0 81.0669 L0 0 Z" copath="M0 0 L497.357 0 L497.357 81.0669 L0 81.0669 L0 0 Z" gXpos="148.137464788732" gYpos="3703.53943652256" gWidth="497.357337687509" gHeight="81.066871873755" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Software libreak aurrera bultzatuko zaitu gaur, egunero egiten duen bezala. Ez ahaztu nor dagoen beti zure alboan: onartu bere laguntza eta lagundu zuk ere, ahal duzunean, Jesukristok esan zuen bezala. Erabili, kontribuitu eta gozatu. Zure gaurko kolorea #0000FF da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="147.754227114144" YPOS="3817.37246755946" OwnPage="7" ItemID="326421846" PTYPE="4" WIDTH="498.102522054764" HEIGHT="81.066871873755" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L498.103 0 L498.103 81.0669 L0 81.0669 L0 0 Z" copath="M0 0 L498.103 0 L498.103 81.0669 L0 81.0669 L0 0 Z" gXpos="147.754227114144" gYpos="3817.37246755946" gWidth="498.102522054764" gHeight="81.066871873755" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Bash-eko one-line batek prozesu askotan lagunduko dizu gaur. Garrantzitsua da aginduak serialki tratatzea eta hari asko ez hastea. Alegia, ez sartu ur handiegitan, ez bazaude seguru zer egiten ari zaren. Zure gaurko kolorea #FFFF00 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="147.754227114144" YPOS="3931.20549859636" OwnPage="7" ItemID="326412454" PTYPE="4" WIDTH="497.250882777902" HEIGHT="81.066871873755" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L497.251 0 L497.251 81.0669 L0 81.0669 L0 0 Z" copath="M0 0 L497.251 0 L497.251 81.0669 L0 81.0669 L0 0 Z" gXpos="147.754227114144" gYpos="3931.20549859636" gWidth="497.250882777902" gHeight="81.066871873755" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="CPU-a %100-ean izango duzu lanean. Garrantzitsua izango da prozesu kritikoei prioritatea ematea. Utzi prozesu txikienak alde batera eta zentratu zaitez benetan axola dutenetan. Badakizu  zertaz ari naizen, ezta? Zure gaurko kolorea #30D5C8 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="147.434862385321" YPOS="4045.03852963326" OwnPage="7" ItemID="326600054" PTYPE="4" WIDTH="498.847706422018" HEIGHT="81.066871873755" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L498.848 0 L498.848 81.0669 L0 81.0669 L0 0 Z" copath="M0 0 L498.848 0 L498.848 81.0669 L0 81.0669 L0 0 Z" gXpos="147.434862385321" gYpos="4045.03852963326" gWidth="498.847706422018" gHeight="81.066871873755" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Memoria kudeaketa manuala erabili nahiko duzu, baina hobe duzu garbage-collector-a erabiltzea. Lan gehiegirekin zabiltza azkenaldian eta zaborra ateratzea ere buruan izan behar abduzu, lehertu egingo zara. Hobe da mundua gelditu, garbitu eta aurrera jarraitzea. Zure gaurko kolorea #FF0000 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="147.434862385321" YPOS="4152.40284938293" OwnPage="7" ItemID="326750550" PTYPE="4" WIDTH="497.570247506725" HEIGHT="81.066835439085" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L497.57 0 L497.57 81.0668 L0 81.0668 L0 0 Z" copath="M0 0 L497.57 0 L497.57 81.0668 L0 81.0668 L0 0 Z" gXpos="147.434862385321" gYpos="4152.40284938293" gWidth="497.570247506725" gHeight="81.066835439085" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Egun gogorra duzu gaur aurretik, bateria aurrezlea alde batera utzi eta aurre egin zure lanei. Programatzaileen sekretu handiena kafe hutsa dela esan ohi da, hartu bat, gaur hartu ez baduzu, eta bestela hartu bigarrena. Zure gaurko kolorea #FFA500 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="147.647772204536" YPOS="4266.23588041982" OwnPage="7" ItemID="326858886" PTYPE="4" WIDTH="496.931518049078" HEIGHT="81.0668354390849" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L496.932 0 L496.932 81.0668 L0 81.0668 L0 0 Z" copath="M0 0 L496.932 0 L496.932 81.0668 L0 81.0668 L0 0 Z" gXpos="147.647772204536" gYpos="4266.23588041982" gWidth="496.931518049078" gHeight="81.0668354390849" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Energia digitala zure alde duzu gaur. Momentu ona da sekzio kritikoak hartzeko. Talde lana ona da, baina aldagai partekatuak batera ukitzen hasten bazarete, pikutara joango zaizue dena. Zure gaurko kolorea #735548 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="488.38915389837" YPOS="3796.94495412844" OwnPage="7" ItemID="327052582" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="488.38915389837" gYpos="3796.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="T"/>
+                <ITEXT CH="aurus"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="213.38915389837" YPOS="3910.94495412844" OwnPage="7" ItemID="327138022" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="213.38915389837" gYpos="3910.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Gemini"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="487.38915389837" YPOS="4024.94495412844" OwnPage="7" ItemID="327394598" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="487.38915389837" gYpos="4024.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Cancer"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="213.38915389837" YPOS="4131.94495412844" OwnPage="7" ItemID="327237622" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="213.38915389837" gYpos="4131.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Leo"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="487.38915389837" YPOS="4245.94495412844" OwnPage="7" ItemID="327256374" PTYPE="4" WIDTH="113.071915937015" HEIGHT="20.2748768726126" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" copath="M0 0 L113.072 0 L113.072 20.2749 L0 20.2749 L0 0 Z" gXpos="487.38915389837" gYpos="4245.94495412844" gWidth="113.071915937015" gHeight="20.2748768726126" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Virgo"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="810.38915389837" YPOS="3595.11009174312" OwnPage="8" ItemID="327282326" PTYPE="4" WIDTH="113.072" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" gXpos="810.38915389837" gYpos="3595.11009174312" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Libra"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="746.368057765081" YPOS="3617.1875150185" OwnPage="8" ItemID="327386678" PTYPE="4" WIDTH="491.737752927559" HEIGHT="92.0986" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L491.738 0 L491.738 92.0986 L0 92.0986 L0 0 Z" copath="M0 0 L491.738 0 L491.738 92.0986 L0 92.0986 L0 0 Z" gXpos="746.368057765081" gYpos="3617.1875150185" gWidth="491.737752927559" gHeight="92.0986" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Gaur zure sare pila bereziki pozik dago, momentu hona da TCP konexioak irekitzeko sare lokalean. Jende berriarekin handshakeak eta  acknowledge seinaleak bidaltzeko oso oso garai ona duzu. Zure gaurko kolorea #000DFF da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="745.98915052708" YPOS="3746.51113935325" OwnPage="8" ItemID="327366390" PTYPE="4" WIDTH="492.473903031388" HEIGHT="92.0986" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L492.474 0 L492.474 92.0986 L0 92.0986 L0 0 Z" copath="M0 0 L492.474 0 L492.474 92.0986 L0 92.0986 L0 0 Z" gXpos="745.98915052708" gYpos="3746.51113935325" gWidth="492.473903031388" gHeight="92.0986" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Gaur planifikatzaile esnatu zara eta aginduak birrordenatu nahi dituzu. Egun ona duzu horretarako.  Lehentasunak zein diren identifikatu behar dituzu, zure bizitzari ordena eman nahi badiozu. Eta garbitu ordenagailuko mahaigaina ere, bada garaia, kotxin@. Zure gaurko kolorea #FF00DD da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="745.98915052708" YPOS="3875.834763688" OwnPage="8" ItemID="327482438" PTYPE="4" WIDTH="491.632588627012" HEIGHT="92.0986" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L491.633 0 L491.633 92.0986 L0 92.0986 L0 0 Z" copath="M0 0 L491.633 0 L491.633 92.0986 L0 92.0986 L0 0 Z" gXpos="745.98915052708" gYpos="3875.834763688" gWidth="491.632588627012" gHeight="92.0986" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Aspaldian lanean dabilen prozesu bat amaituko da, eta horrek uste zenuena baino errekutso gehiago askatuko ditu. Ez zinen gogoratzen GPUa %90 baino gutxiago lanean izatea zer zen, baina oraintxe RAM guztia libratuko da. Ez sartu beste prozesurik, tarte batean, bederen. Zure gaurko kolorea #C8FF00 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="745.673394495413" YPOS="4005.15838802275" OwnPage="8" ItemID="327581670" PTYPE="4" WIDTH="493.211009174312" HEIGHT="92.0986" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L493.211 0 L493.211 92.0986 L0 92.0986 L0 0 Z" copath="M0 0 L493.211 0 L493.211 92.0986 L0 92.0986 L0 0 Z" gXpos="745.673394495413" gYpos="4005.15838802275" gWidth="493.211009174312" gHeight="92.0986" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Zure prozesuen prioritatea handia izango da gaur, aprobetxatu kalkuluei etekin handia ateratzeko. Ez dakizu oso ondo zergatik, baina CPUaren tenperatura ez da 50º tik igotzen ari. Aprobetxatu lasaitasun hori. Zure gaurko kolorea #FF33EE da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="745.673394495413" YPOS="4127.13302778931" OwnPage="8" ItemID="327768246" PTYPE="4" WIDTH="491.948081528653" HEIGHT="92.0985" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L491.948 0 L491.948 92.0985 L0 92.0985 L0 0 Z" copath="M0 0 L491.948 0 L491.948 92.0985 L0 92.0985 L0 0 Z" gXpos="745.673394495413" gYpos="4127.13302778931" gWidth="491.948081528653" gHeight="92.0985" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Gaur sare lokala bereziki libre izango duzu inguruan, momentua da broadcast asko egiteko. Ez ahaztu zure lagunak eta prozesuak, eta ireki socketa aspaldian ikusi ez duzun pertsona horrekin. Broadcast, broadcast, broadcast... Zure gaurko kolorea #D3FF0F da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="745.883898516524" YPOS="4256.45665212406" OwnPage="8" ItemID="327963670" PTYPE="4" WIDTH="491.316139686275" HEIGHT="92.0985000000001" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L491.316 0 L491.316 92.0985 L0 92.0985 L0 0 Z" copath="M0 0 L491.316 0 L491.316 92.0985 L0 92.0985 L0 0 Z" gXpos="745.883898516524" gYpos="4256.45665212406" gWidth="491.316139686275" gHeight="92.0985000000001" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3" FONTSIZE="15"/>
+                <ITEXT FONTSIZE="15" CH="Gaur bateria %100-ean izango duzu, momentua da GPU-ak behar dituen lanak egiten uzteko. Esperimentuak egiteko oso garai ona da, bizitzaren zentzu guztietan. Ez itxi ateak FP16 kalkuluak egiteari, inoiz egin ez badituzu. Zure gaurko kolorea #008000 da."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1083.38915389837" YPOS="3723.4873247546" OwnPage="8" ItemID="328183878" PTYPE="4" WIDTH="113.072" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" gXpos="1083.38915389837" gYpos="3723.4873247546" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Escorpius"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="809.38915389837" YPOS="3853.00063947414" OwnPage="8" ItemID="328178710" PTYPE="4" WIDTH="113.072" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" gXpos="809.38915389837" gYpos="3853.00063947414" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Sagitarius"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1083.38915389837" YPOS="3982.37787248561" OwnPage="8" ItemID="328417574" PTYPE="4" WIDTH="127.060125262836" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L127.06 0 L127.06 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L127.06 0 L127.06 23.0339 L0 23.0339 L0 0 Z" gXpos="1083.38915389837" gYpos="3982.37787248561" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Capricornius"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="809.38915389837" YPOS="4104.48294208096" OwnPage="8" ItemID="328276358" PTYPE="4" WIDTH="113.072" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" gXpos="809.38915389837" gYpos="4104.48294208096" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Aquarius"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="1083.38915389837" YPOS="4232.86017509243" OwnPage="8" ItemID="328298630" PTYPE="4" WIDTH="113.072" HEIGHT="23.0339430228705" FRTYPE="0" CLIPEDIT="1" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" copath="M0 0 L113.072 0 L113.072 23.0339 L0 23.0339 L0 0 Z" gXpos="1083.38915389837" gYpos="4232.86017509243" gWidth="113.072" gHeight="23.0339430228705" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1" FONT="Futura Extra Bold" FONTSIZE="16"/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="16" CH="Piscis"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="152.30192293578" YPOS="5388.77064220184" OwnPage="11" ItemID="332708470" PTYPE="4" WIDTH="485.284403669725" HEIGHT="86.5321100917427" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L485.284 0 L485.284 86.5321 L0 86.5321 L0 0 Z" copath="M0 0 L485.284 0 L485.284 86.5321 L0 86.5321 L0 0 Z" gXpos="152.30192293578" gYpos="5388.77064220184" gWidth="0" gHeight="0" ALIGN="3" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="3"/>
+                <ITEXT CH="Software Libre Taldea (SLT), 2021-2022 ikasturtean sortutako taldea da, Donostiako Informatika Fakultateko lagun batzuen ekimenez. Software, hardware eta kultura librean dugun interesak bultzatu gintuen talde hau sortzera, gai hauek eztabaidatzeko eta hauei buruzko konzientzia zabaltzeko."/>
+                <trail PARENT="New Style"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="191.109262385321" YPOS="5868.1376146789" OwnPage="11" ItemID="332699462" PTYPE="2" WIDTH="190" HEIGHT="190.110091743124" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.165505226480836" LOCALSCY="0.165505226480836" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="irudiak/qr-code-web.png" IRENDER="0" EMBEDDED="0" path="M0 0 L190 0 L190 190.11 L0 190.11 L0 0 Z" copath="M0 0 L190 0 L190 190.11 L0 190.11 L0 0 Z" gXpos="191.109262385321" gYpos="5868.1376146789" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="140.036697247706" YPOS="5351.33944954128" OwnPage="11" ItemID="332722214" PTYPE="4" WIDTH="515.229357798165" HEIGHT="34.1284403669779" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L515.229 0 L515.229 34.1284 L0 34.1284 L0 0 Z" copath="M0 0 L515.229 0 L515.229 34.1284 L0 34.1284 L0 0 Z" gXpos="140.036697247706" gYpos="5351.33944954128" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="24" CH="Zer gara gu? Nor gara gu?"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="153.587155963303" YPOS="5519.55963302753" OwnPage="11" ItemID="332626518" PTYPE="4" WIDTH="484.844036697248" HEIGHT="273.467889908257" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L484.844 0 L484.844 273.468 L0 273.468 L0 0 Z" copath="M0 0 L484.844 0 L484.844 273.468 L0 273.468 L0 0 Z" gXpos="153.587155963303" gYpos="5519.55963302753" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Software, teknologia eta kultura librearen..."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• erabilera bultatzea eta aldarrikatzea fakultate barnean eta kanpoan."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• garrantzia eta software propietarioaren kaltea ikusaraztea."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• inguruan eztabaidatzeko talde inklusiboa izatea."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• inguruko ekitaldiak, tailerrak edo bestelako ekintzak antolatzea."/>
+                <para ALIGN="3"/>
+                <ITEXT CH="Nola?"/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• Urteroko Software eta Teknologia Libreen Ekitaldiak. Egun bateko"/>
+                <para ALIGN="3"/>
+                <ITEXT CH="iraupena duten ekitaldiak dira, hitzaldiak, mahi inguruak, jolasak,"/>
+                <para ALIGN="3"/>
+                <ITEXT CH="eta bestelakoak egiten ditugu."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• Urtean zehar informatikaren eta kultura librearen bestelako ekital-"/>
+                <para ALIGN="3"/>
+                <ITEXT CH="dietan parte hartzea. Adibidez: Informatika Fakultateko eguna, eta"/>
+                <para ALIGN="3"/>
+                <ITEXT CH="Hackathoiak."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• Software eta kultura librea zabaltzea blogen, bideoen, sare sozialen"/>
+                <para ALIGN="3"/>
+                <ITEXT CH="(libreak), agerraldi publikoen, eta fanzineen bitartez."/>
+                <para ALIGN="3"/>
+                <tab/>
+                <ITEXT CH="• Taldearen bilera periodikoak, informatika fakultatean."/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="139.036697247706" YPOS="5480.33944954128" OwnPage="11" ItemID="332667686" PTYPE="4" WIDTH="515.229357798165" HEIGHT="34.1284403669779" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L515.229 0 L515.229 34.1284 L0 34.1284 L0 0 Z" copath="M0 0 L515.229 0 L515.229 34.1284 L0 34.1284 L0 0 Z" gXpos="139.036697247706" gYpos="5480.33944954128" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT FONT="Futura Extra Bold" FONTSIZE="24" CH="Gure helburuak"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="155.229357798165" YPOS="5823.82762335346" OwnPage="11" ItemID="332952678" PTYPE="4" WIDTH="484.183486238533" HEIGHT="20.9686065040978" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L484.183 0 L484.183 20.9686 L0 20.9686 L0 0 Z" copath="M0 0 L484.183 0 L484.183 20.9686 L0 20.9686 L0 0 Z" gXpos="155.229357798165" gYpos="5823.82762335346" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle/>
+                <ITEXT CH="Gure ekitaldi, bilera, eta bestelako berrientzako, sartu gure Telegrameko kanalean!"/>
+                <trail ALIGN="3"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="411.109262385321" YPOS="5868.1376146789" OwnPage="11" ItemID="333384614" PTYPE="2" WIDTH="190" HEIGHT="190.110091743124" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="0.16564952048823" LOCALSCY="0.16564952048823" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="0" RATIO="1" Pagenumber="0" PFILE="irudiak/qr-code-telegram.png" IRENDER="0" EMBEDDED="0" path="M0 0 L190 0 L190 190.11 L0 190.11 L0 0 Z" copath="M0 0 L190 0 L190 190.11 L0 190.11 L0 0 Z" gXpos="411.109262385321" gYpos="5868.1376146789" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1"/>
+        <PAGEOBJECT XPOS="447.229357798165" YPOS="6072.82762335346" OwnPage="11" ItemID="333407238" PTYPE="4" WIDTH="119.176236607429" HEIGHT="20.9686065040978" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L119.176 0 L119.176 20.9686 L0 20.9686 L0 0 Z" copath="M0 0 L119.176 0 L119.176 20.9686 L0 20.9686 L0 0 Z" gXpos="447.229357798165" gYpos="6072.82762335346" gWidth="0" gHeight="0" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1"/>
+                <ITEXT CH="Telegrameko kanala"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+        <PAGEOBJECT XPOS="225.229357798165" YPOS="6072.82762335346" OwnPage="11" ItemID="333482262" PTYPE="4" WIDTH="119.176236607429" HEIGHT="20.9686065040978" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L119.176 0 L119.176 20.9686 L0 20.9686 L0 0 Z" copath="M0 0 L119.176 0 L119.176 20.9686 L0 20.9686 L0 0 Z" gXpos="225.229357798165" gYpos="6072.82762335346" gWidth="0" gHeight="0" ALIGN="1" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+            <StoryText>
+                <DefaultStyle ALIGN="1"/>
+                <ITEXT CH="Gure webgunea"/>
+                <trail ALIGN="1"/>
+            </StoryText>
+        </PAGEOBJECT>
+    </DOCUMENT>
+</SCRIBUSUTF8NEW>
